@@ -1,0 +1,8 @@
+Twitter banter about Bluetooth and SLIP reminded me that I had reimplemented my
+own Bluetooth Network Encapsulation Protocol (BNEP) alternative on top of L2CAP
+with the latter's ESC, ESC_ESC, ESC_END & END technique for frame delimiting,
+but never got around to perfecting it before publishing it and now who cares?
+
+Named after the glowing cube in The Avengers (2012) that I had just watched.
+
+apt install libbluetooth-dev libcap-dev libgio-2.0-dev
